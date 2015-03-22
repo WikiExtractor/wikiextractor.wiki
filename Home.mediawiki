@@ -2,54 +2,11 @@
 
 The Wikipedia extractor tool extracts plain text from a Wikipedia database dump, discarding any other information or annotation present in Wikipedia pages, such as images, tables, references and lists.
 
-Each document in the dump of the encyclopedia is representend as a single XML element, encoded as illustrated in the following example from the document titled ''Armonium'':
- <page>
-  <title>Armonium</title>
-  <id>2</id>
-  <timestamp>2008-06-22T21:48:55Z</timestamp>
-  <username>Nemo bis</username>
-  <comment>italiano</comment>
-  <text xml:space="preserve">[[Immagine:Harmonium2.jpg|thumb|right|300 px]]
-  
-  L''''armonium'''' (in francese, ''harmonium'') è uno [[strumenti musicali|
-  strumento musicale]] azionato con una [[tastiera (musica)|tastiera]], detta
-  manuale. Sono stati costruiti anche alcuni armonium con due manuali.
-  
-  ==Armonium occidentale==
-  Come l'[[organo (musica)|organo]], l'armonium è utilizzato tipicamente in
-  [[chiesa (architettura)|chiesa]], per l'esecuzione di [[musica sacra]], ed è
-  fornito di pochi registri, quando addirittura in certi casi non ne possiede
-  nemmeno uno: il suo [[timbro (musica)|timbro]] è molto meno ricco di quello
-  organistico e così pure la sua estensione.
-  
-  ...
-  
-  ==Armonium indiano==
-  {{S sezione}}
-  
-  == Voci correlate ==
-  *[[Musica]]
-  *[[Generi musicali]]</text>
-</page></nowiki>
+The tool is written in Python and requires no additional library.
 
-For this document the Wikipedia extractor produces the following plain text:
- <doc id="2" url="http://it.wikipedia.org/wiki/Armonium">
- Armonium.
- L'armonium (in francese, “harmonium”) è uno strumento musicale azionato con
- una tastiera, detta manuale. Sono stati costruiti anche alcuni armonium con
- due manuali.
- 
- Armonium occidentale.
- Come l'organo, l'armonium è utilizzato tipicamente in chiesa, per l'esecuzione
- di musica sacra, ed è fornito di pochi registri, quando addirittura in certi
- casi non ne possiede nemmeno uno: il suo timbro è molto meno ricco di quello
- organistico e così pure la sua estensione.
- ...
- </doc>
+Wikipedia articles are written in the [http://www.mediawiki.org/wiki/Help:Formatting MediaWiki Markup Language] which provides a simple notation for formatting text (bolds, italics, underlines, images, tables, etc.). It is also posible to insert HTML markup in the documents. Wiki and HTML tags are sometimes misused (unclosed tags, wrong attributes, etc.), therefore the extractor deploys some heuristics in order to circumvent such problems.
 
-The extraction tool is written in Python and requires no additional library.
-
-Wikipedia articles are written in the [http://www.mediawiki.org/wiki/Help:Formatting MediaWiki Markup Language] which provides a simple notation for formatting text (bolds, italics, underlines, images, tables, etc.). It is also posible to insert HTML markup in the documents. Wiki and HTML tags are often misused (unclosed tags, wrong attributes, etc.), therefore the extractor deploys several heuristics in order to circumvent such problems. A currently missing feature for the extractor is template expansion.
+The current beta version is capable of performing template expansion to some extent.
 
 ==Usage==
 [http://medialab.di.unipi.it/wiki/Wikipedia_Extractor WikiExtractor.py] is a Python script that extracts and cleans text from a [http://download.wikimedia.org/ Wikipedia database dump].
