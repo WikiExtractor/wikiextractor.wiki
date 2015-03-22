@@ -51,3 +51,40 @@ The extraction tool is written in Python and requires no additional library.
 
 Wikipedia articles are written in the [http://www.mediawiki.org/wiki/Help:Formatting MediaWiki Markup Language] which provides a simple notation for formatting text (bolds, italics, underlines, images, tables, etc.). It is also posible to insert HTML markup in the documents. Wiki and HTML tags are often misused (unclosed tags, wrong attributes, etc.), therefore the extractor deploys several heuristics in order to circumvent such problems. A currently missing feature for the extractor is template expansion.
 
+==Usage==
+[http://medialab.di.unipi.it/wiki/Wikipedia_Extractor WikiExtractor.py] is a Python script that extracts and cleans text from a [http://download.wikimedia.org/ Wikipedia database dump].
+The output is stored in a number of files of similar size in a given directory.
+Each file will contains several documents in this [[http://medialab.di.unipi.it/wiki/Document_Format|document format]].
+
+This is a beta version that performs template expansion by preprocesssng the whole dump and
+extracting template definitions.
+
+Usage:
+ WikiExtractor.py [options] xml-dump-file
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -o OUTPUT, --output OUTPUT
+                        output directory
+  -b n[KM], --bytes n[KM]
+                        put specified bytes per output file (default is 1M)
+  -B BASE, --base BASE  base URL for the Wikipedia pages
+  -c, --compress        compress output files using bzip
+  -l, --links           preserve links
+  -ns ns1,ns2, --namespaces ns1,ns2
+                        accepted namespaces
+  -q, --quiet           suppress reporting progress info
+  -s, --sections        preserve sections
+  -a, --article         analyze a file containing a single article
+  --templates TEMPLATES
+                        use or create file containing templates
+  -v, --version         print program version
+
+=== Wikipeda dumps ===
+* [http://download.wikimedia.org/ All Wikipedia database dumps]
+* [http://meta.wikimedia.org/wiki/Data_dump_torrents torrents] for use with a BitTorrent client such as [http://www.utorrent.com/ uTorrent]
+
+== Related Work ==
+* [http://www.cs.technion.ac.il/~gabr/resources/code/wikiprep/ WikiPrep] A Perl tool for preprocessing Wikipedia XML dumps.
+* [http://evanjones.ca/software/wikipedia2text.html Extracting Text from Wikipedia] Another Python tool for text extracting from Wikipedia XML dumps.
+* [http://www.mediawiki.org/wiki/Alternative_parsers Alternative Parsers] A list of links, descriptions, and status reports of the various alternative MediaWiki parsers.
