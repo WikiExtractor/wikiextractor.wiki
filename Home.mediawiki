@@ -1,16 +1,16 @@
 ==Introduction==
 
-The Wikipedia extractor tool extracts plain text from a Wikipedia database dump, discarding any other information or annotation present in Wikipedia pages, such as images, tables, references and lists.
+[http://medialab.di.unipi.it/wiki/Wikipedia_Extractor WikiExtractor.py] is a Python script that extracts and cleans text from a [http://download.wikimedia.org/ Wikipedia database dump].
 
 The tool is written in Python and requires no additional library.
 
-Wikipedia articles are written in the [http://www.mediawiki.org/wiki/Help:Formatting MediaWiki Markup Language] which provides a simple notation for formatting text (bolds, italics, underlines, images, tables, etc.). It is also posible to insert HTML markup in the documents. Wiki and HTML tags are sometimes misused (unclosed tags, wrong attributes, etc.), therefore the extractor deploys some heuristics in order to circumvent such problems.
+Wikipedia articles are written in the [http://www.mediawiki.org/wiki/Help:Formatting MediaWiki Markup Language] which provides a simple notation for formatting text (bolds, italics, underlines, images, tables, etc.). It also allows inserting HTML markup in the documents. Wiki and HTML tags are sometimes misused (unclosed tags, wrong attributes, etc.), therefore the extractor deploys some heuristics in order to circumvent such problems.
 
-The current beta version is capable of performing template expansion to some extent.
+The current beta version of WikiExtrctor.py is capable of performing template expansion to some extent.
 
 ==Usage==
-[http://medialab.di.unipi.it/wiki/Wikipedia_Extractor WikiExtractor.py] is a Python script that extracts and cleans text from a [http://download.wikimedia.org/ Wikipedia database dump].
-The output is stored in a number of files of similar size in a given directory.
+The script is invoked with a Wikipedia dump file as an argument.
+The output is stored in a number of files of similar size in a chosen directory.
 Each file will contains several documents in this [[http://medialab.di.unipi.it/wiki/Document_Format|document format]].
 
 This is a beta version that performs template expansion by preprocesssng the whole dump and
@@ -18,7 +18,7 @@ extracting template definitions.
 
 Usage:
  WikiExtractor.py [options] xml-dump-file
-
+  
 optional arguments:
   -h, --help            show this help message and exit
   -o OUTPUT, --output OUTPUT
@@ -36,6 +36,8 @@ optional arguments:
   --templates TEMPLATES
                         use or create file containing templates
   -v, --version         print program version
+
+Saving templates to a file will speed up performing extraction the next time, assuming template definitions have not changed.
 
 === Wikipeda dumps ===
 * [http://download.wikimedia.org/ All Wikipedia database dumps]
