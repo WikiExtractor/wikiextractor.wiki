@@ -35,9 +35,12 @@ optional arguments:
   -a, --article         analyze a file containing a single article
   --templates TEMPLATES
                         use or create file containing templates
+  --no-templates        do not expand templates
   -v, --version         print program version
 
 Saving templates to a file will speed up performing extraction the next time, assuming template definitions have not changed.
+
+Option --no-templates significantly speeds up the extractor, avoiding the cost of expanding [[https://www.mediawiki.org/wiki/Help:Templates MediaWiki templates]].
 
 === Wikipeda dumps ===
 * [http://download.wikimedia.org/ All Wikipedia database dumps]
