@@ -40,7 +40,7 @@ optional arguments:
 
 Saving templates to a file will speed up performing extraction the next time, assuming template definitions have not changed.
 
-Option --no-templates significantly speeds up the extractor, avoiding the cost of expanding [[https://www.mediawiki.org/wiki/Help:Templates|MediaWiki templates]].
+Option --no-templates significantly speeds up the extractor, avoiding the cost of expanding [https://www.mediawiki.org/wiki/Help:Templates MediaWiki templates].
 
 === Wikipeda dumps ===
 * [http://download.wikimedia.org/ All Wikipedia database dumps]
