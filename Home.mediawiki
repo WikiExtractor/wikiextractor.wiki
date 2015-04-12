@@ -31,11 +31,13 @@ optional arguments:
   -ns ns1,ns2, --namespaces ns1,ns2
                         accepted namespaces
   -q, --quiet           suppress reporting progress info
+  --debug               print debug info
   -s, --sections        preserve sections
   -a, --article         analyze a file containing a single article
   --templates TEMPLATES
                         use or create file containing templates
   --no-templates        do not expand templates
+  --threads THREADS     Number of threads to use (default 8)
   -v, --version         print program version
 
 Saving templates to a file will speed up performing extraction the next time, assuming template definitions have not changed.
