@@ -10,6 +10,8 @@ The current beta version of WikiExtrctor.py is capable of performing template ex
 
 ==Usage==
 The script is invoked with a Wikipedia dump file as an argument.
+Use the article dumps which are available as http://dumps.wikimedia.org/XXwiki/latest/XXwiki-latest-pages-articles.xml.bz2, where XX is the language identifier (e.g. en, es, zh).
+
 The output is stored in a number of files of similar size in a chosen directory.
 Each file will contains several documents in this [[http://medialab.di.unipi.it/wiki/Document_Format|document format]].
 
