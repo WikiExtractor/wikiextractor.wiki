@@ -19,9 +19,8 @@ This version that performs template expansion by preprocesssng the whole dump an
 extracting template definitions.
 
 Usage:
-
-optional arguments:
   WikiExtractor.py [options] xml-dump-file
+optional arguments:
   -h, --help            show this help message and exit
   -o OUTPUT, --output OUTPUT
                         output directory
@@ -46,7 +45,7 @@ Saving templates to a file will speed up performing extraction the next time, as
 
 Option --no-templates significantly speeds up the extractor, avoiding the cost of expanding [https://www.mediawiki.org/wiki/Help:Templates MediaWiki templates].
 
-=== Wikipeda dumps ===
+== Wikipeda dumps ==
 * [http://download.wikimedia.org/ All Wikipedia database dumps]
 * [http://meta.wikimedia.org/wiki/Data_dump_torrents torrents] for use with a BitTorrent client such as [http://www.utorrent.com/ uTorrent]
 
