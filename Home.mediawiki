@@ -15,11 +15,11 @@ Use the article dumps which are available as http://dumps.wikimedia.org/XXwiki/l
 The output is stored in a number of files of similar size in a chosen directory.
 Each file will contains several documents in this [[http://medialab.di.unipi.it/wiki/Document_Format|document format]].
 
-This is a beta version that performs template expansion by preprocesssng the whole dump and
+This version that performs template expansion by preprocesssng the whole dump and
 extracting template definitions.
 
 Usage:
-  WikiExtractor.py [options] xml-dump-file
+  WikiExtractor.py [options] xml_dump_file
     
 optional arguments:
   -h, --help            show this help message and exit
