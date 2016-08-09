@@ -19,9 +19,9 @@ This version that performs template expansion by preprocesssng the whole dump an
 extracting template definitions.
 
 Usage:
-  WikiExtractor.py [options] xml_dump_file
-    
+
 optional arguments:
+  WikiExtractor.py [options] xml-dump-file
   -h, --help            show this help message and exit
   -o OUTPUT, --output OUTPUT
                         output directory
