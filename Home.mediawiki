@@ -24,9 +24,10 @@ optional arguments:
   -h, --help            show this help message and exit
   -o OUTPUT, --output OUTPUT
                         output directory
-  -b n[KM], --bytes n[KM]
+  --processes PROCESSES
+                        Number of processes to use (default 23)
+  -b n[KMG], --bytes n[KMG]
                         put specified bytes per output file (default is 1M)
-  -B BASE, --base BASE  base URL for the Wikipedia pages
   -c, --compress        compress output files using bzip
   -l, --links           preserve links
   -ns ns1,ns2, --namespaces ns1,ns2
@@ -38,6 +39,13 @@ optional arguments:
   --templates TEMPLATES
                         use or create file containing templates
   --no-templates        do not expand templates
+  -r, --revision        Include the document revision id (default=False)
+  --min_text_length MIN_TEXT_LENGTH
+                        Minimum expanded text length required to write
+                        document (default=0)
+  --filter_disambig_pages
+                        Remove pages from output that contain disabmiguation
+                        markup (default=False)
   --threads THREADS     Number of threads to use (default 8)
   -v, --version         print program version
 
