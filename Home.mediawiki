@@ -6,7 +6,7 @@ The tool is written in Python and requires no additional library.
 
 Wikipedia articles are written in the [http://www.mediawiki.org/wiki/Help:Formatting MediaWiki Markup Language] which provides a simple notation for formatting text (bolds, italics, underlines, images, tables, etc.). It also allows inserting HTML markup in the documents. Wiki and HTML tags are sometimes misused (unclosed tags, wrong attributes, etc.), therefore the extractor deploys some heuristics in order to circumvent such problems.
 
-The current beta version of WikiExtrctor.py is capable of performing template expansion to some extent.
+WikiExtrctor.py is capable of performing template expansion to some extent: it does not fully support Lua modules.
 
 ==Usage==
 The script is invoked with a Wikipedia dump file as an argument.
