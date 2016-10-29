@@ -23,7 +23,8 @@ Usage:
 optional arguments:
   -h, --help            show this help message and exit
   -o OUTPUT, --output OUTPUT
-                        output directory
+                        directory for extracted files (or '-' for dumping to
+                        stdout)
   --processes PROCESSES
                         Number of processes to use (default 23)
   -b n[KMG], --bytes n[KMG]
