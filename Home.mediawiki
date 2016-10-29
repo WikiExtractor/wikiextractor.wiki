@@ -1,6 +1,6 @@
 ==Introduction==
 
-[http://medialab.di.unipi.it/wiki/Wikipedia_Extractor WikiExtractor.py] is a Python script that extracts and cleans text from a [http://download.wikimedia.org/ Wikipedia database dump].
+[http://medialab.di.unipi.it/wiki/Wikipedia_Extractor WikiExtractor.py] is a script that extracts and cleans text from a [http://download.wikimedia.org/ Wikipedia database dump].
 
 The tool is written in Python and requires no additional library.
 
