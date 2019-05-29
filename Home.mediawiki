@@ -43,7 +43,7 @@ optional arguments:
   -a, --article         analyze a file containing a single article
   --templates TEMPLATES
                         use or create file containing templates
-  --no-templates        do not expand templates
+  --no_templates        do not expand templates
   -r, --revision        Include the document revision id (default=False)
   --min_text_length MIN_TEXT_LENGTH
                         Minimum expanded text length required to write
