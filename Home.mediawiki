@@ -6,7 +6,7 @@ The tool is written in Python and requires no additional library.
 
 Wikipedia articles are written in the [http://www.mediawiki.org/wiki/Help:Formatting MediaWiki Markup Language] which provides a simple notation for formatting text (bolds, italics, underlines, images, tables, etc.). It also allows inserting HTML markup in the documents. Wiki and HTML tags are sometimes misused (unclosed tags, wrong attributes, etc.), therefore the extractor deploys some heuristics in order to circumvent such problems.
 
-WikiExtrctor.py is capable of performing template expansion to some extent: it does not fully support Lua modules.
+WikiExtractor.py is capable of performing template expansion to some extent: it does not fully support Lua modules.
 
 ==Usage==
 The script is invoked with a Wikipedia dump file as an argument.
@@ -58,7 +58,7 @@ Saving templates to a file will speed up performing extraction the next time, as
 
 Option --no-templates significantly speeds up the extractor, avoiding the cost of expanding [https://www.mediawiki.org/wiki/Help:Templates MediaWiki templates].
 
-== Wikipeda dumps ==
+== Wikipedia dumps ==
 * [http://download.wikimedia.org/ All Wikipedia database dumps]
 * [http://meta.wikimedia.org/wiki/Data_dump_torrents torrents] for use with a BitTorrent client such as [http://www.utorrent.com/ uTorrent]
 
