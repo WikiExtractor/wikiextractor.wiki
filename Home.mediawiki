@@ -19,7 +19,7 @@ Each file will contains several documents in this format:
     ...
     </doc>
 
-Template expansion requires preprocesssng first the whole dump and
+Template expansion requires preprocessing first the whole dump and
 collecting template definitions.
 
 Usage:
