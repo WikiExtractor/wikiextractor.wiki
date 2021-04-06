@@ -21,4 +21,4 @@ Here is an example of a &lt;tt&gt;doc&lt;/tt&gt; element:
 
 Notice that because of Wikipedia conventions, the first sentence is the title of the article.
 
-Such documents are produced by [Wikipedia Extractor](https://github.com/attardi/wikiextractor).
+Such documents are produced by [Wikipedia Extractor](https://github.com/attardi/wikiextractor) .
